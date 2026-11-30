@@ -1,0 +1,13 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["4YP5DUU8MU.com.emm.KVMGo"],
+        "components": [
+          { "/": "/kvm/pair", "comment": "Appairage par le QR code de l'écran Rigel" },
+          { "/": "/kvm/pair/", "comment": "Même adresse avec la barre finale" }
+        ]
+      }
+    ]
+  }
+}
